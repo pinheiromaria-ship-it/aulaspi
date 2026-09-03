@@ -1,84 +1,83 @@
 <!DOCTYPE html>
+
 <html>
+
 <head>
+
 <meta charset="UTF-8">
+
 <title>Eventos</title>
+
 </head>
+
 <body>
-private String nome;
-
-	private String local;
-
-	private String data;
-
-	private String horario;
 
 
 
-	public String getNome() {
-
-		return nome;
-
-	}
+	<h1>Adicionar Evento</h1>
 
 
 
-	public void setNome(String nome) {
-
-		this.nome = nome;
-
-	}
+	<form action="/eventos" method="post">
 
 
 
-	public String getLocal() {
-
-		return local;
-
-	}
+		<div>
 
 
 
-	public void setLocal(String local) {
-
-		this.local = local;
-
-	}
+			<label>Nome</label> <input type="text" name="nome">
 
 
 
-	public String getData() {
+		</div>
 
-		return data;
-
-	}
+		<div>
 
 
 
-	public void setData(String data) {
-
-		this.data = data;
-
-	}
+			<label>Local</label> <input type="text" name="local">
 
 
 
-	public String getHorario() {
+		</div>
 
-		return horario;
-
-	}
+		<div>
 
 
 
-	public void setHorario(String horario) {
-
-		this.horario = horario;
-
-	}
+			<label>Data</label> <input type="text" name="data">
 
 
 
-}
+		</div>
+
+		<div>
+
+
+
+			<label>Horário</label> <input type="text" name="horario">
+
+
+
+		</div>
+
+		<div>
+
+
+
+			<button type="submit">Salvar</button>
+
+			<button type="reset">Limpar</button>
+
+		</div>
+
+
+
+	</form>
+
+
+
 </body>
+
 </html>
