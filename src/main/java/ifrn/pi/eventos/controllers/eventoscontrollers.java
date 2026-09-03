@@ -16,7 +16,7 @@ import ifrn.pi.eventos.repositories.EventoRepository;
 		
 	@RequestMapping("/eventos/form")
 	public String form() {
-	return "formEvento";
+	return "eventos/formEvento";
 	}
 	
 	@PostMapping("/eventos")
@@ -25,7 +25,7 @@ import ifrn.pi.eventos.repositories.EventoRepository;
 		System.out.println(evento);
 		er.save(evento);
 		
-		return "evento-adicionado";
+		return "evento/evento-adicionado";
 	}
 
 	}
